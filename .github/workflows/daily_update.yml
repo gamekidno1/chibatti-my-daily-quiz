@@ -2,7 +2,6 @@ name: Generate Daily Quiz
 
 on:
   schedule:
-    - cron: '0 15 * * *'
   workflow_dispatch:
 
 jobs:
